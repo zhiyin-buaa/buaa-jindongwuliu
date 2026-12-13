@@ -2,6 +2,58 @@
 (function () {
   'use strict';
 
+  /* ---------- 0. 移动端抽屉菜单 ---------- */
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var menu = document.getElementById('mMenu');
+    var mask = document.getElementById('menuMask');
+    var closeBtn = document.getElementById('menuClose');
+    if (!btn || !menu) return;
+
+    var lastFocus = null;
+
+    function open() {
+      lastFocus = document.activeElement;
+      menu.classList.add('is-open');
+      menu.setAttribute('aria-hidden', 'false');
+      btn.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('menu-open');
+      // 焦点移到关闭按钮，方便键盘/读屏用户
+      if (closeBtn) setTimeout(function () { closeBtn.focus(); }, 60);
+    }
+
+    function close() {
+      menu.classList.remove('is-open');
+      menu.setAttribute('aria-hidden', 'true');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('menu-open');
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    btn.addEventListener('click', open);
+    if (closeBtn) closeBtn.addEventListener('click', close);
+    if (mask) mask.addEventListener('click', close);
+
+    // 点击菜单里的链接后自动关闭
+    menu.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', close);
+    });
+
+    // ESC 关闭
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('is-open')) close();
+    });
+
+    // 视口变宽后自动关闭（切到桌面布局）
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        if (window.innerWidth > 1040 && menu.classList.contains('is-open')) close();
+      }, 150);
+    });
+  })();
+
   /* ---------- 1. 点阵地球（生成经纬点阵，形成球体感知） ---------- */
   var grid = document.getElementById('dotGrid');
   if (grid) {

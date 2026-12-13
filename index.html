@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>京东物流 省心高效|技术驱动_快递物流双服务,助力千万家企业降本增效</title>
 <meta name="description" content="京东物流官网视觉复刻（静态页面，仅用于学习演示，非官方站点）。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -64,6 +64,11 @@
 <!-- ============ 主导航 ============ -->
 <header class="header">
   <div class="container">
+    <!-- 移动端菜单按钮 -->
+    <button class="m-menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mMenu">
+      <span></span><span></span><span></span>
+    </button>
+
     <a class="logo" href="#top" aria-label="京东物流">
       <svg class="logo-mark" viewBox="0 0 60 30"><use href="#i-logo"/></svg>
       <span class="logo-text">京东物流</span>
@@ -167,6 +172,64 @@
     </ul>
   </div>
 </header>
+
+<!-- ============ 移动端抽屉菜单 ============ -->
+<div class="m-menu" id="mMenu" aria-hidden="true">
+  <div class="m-menu-mask" id="menuMask"></div>
+  <div class="m-menu-panel" role="dialog" aria-modal="true" aria-label="站点导航">
+    <div class="m-menu-head">
+      <span class="m-menu-logo">
+        <svg class="logo-mark" viewBox="0 0 60 30"><use href="#i-logo"/></svg>
+        <span class="logo-text">京东物流</span>
+      </span>
+      <button class="m-menu-close" id="menuClose" type="button" aria-label="关闭菜单">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <nav class="m-nav">
+      <a class="m-nav-link" href="#top">首页</a>
+
+      <details class="m-nav-group">
+        <summary>服务与产品</summary>
+        <div class="m-nav-sub">
+          <a href="#services">快递快运服务</a>
+          <a href="#services">仓配一体服务</a>
+          <a href="#services">大件服务</a>
+          <a href="#services">送仓服务</a>
+          <a href="#services">冷链服务</a>
+          <a href="#services">医药服务</a>
+          <a href="#services">京东服务</a>
+          <a href="#services">运力服务</a>
+          <a href="#services">国际物流</a>
+          <a href="#services">物流科技</a>
+        </div>
+      </details>
+
+      <details class="m-nav-group">
+        <summary>解决方案</summary>
+        <div class="m-nav-sub">
+          <a href="#industry">快消</a>
+          <a href="#industry">服饰</a>
+          <a href="#industry">家电</a>
+          <a href="#industry">3C</a>
+          <a href="#industry">汽车</a>
+          <a href="#industry">生鲜</a>
+        </div>
+      </details>
+
+      <a class="m-nav-link" href="#network">服务支持</a>
+      <a class="m-nav-link" href="#news">新闻动态</a>
+      <a class="m-nav-link" href="#app">APP下载</a>
+      <a class="m-nav-link" href="#footer">关于京东物流</a>
+    </nav>
+
+    <div class="m-menu-foot">
+      <span>客服热线</span>
+      <b>950616</b>
+    </div>
+  </div>
+</div>
 
 <!-- ============ 首屏 Banner 轮播 ============ -->
 <section class="hero" id="top" aria-roledescription="carousel" aria-label="京东物流宣传图">
