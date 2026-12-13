@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>京东物流 省心高效|技术驱动_快递物流双服务,助力千万家企业降本增效</title>
+<meta name="description" content="京东物流官网视觉复刻（静态页面，仅用于学习演示，非官方站点）。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SVG 图标 ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <symbol id="i-logo" viewBox="0 0 60 30"><text x="0" y="24" font-family="Arial Black, Arial" font-weight="900" font-size="27" fill="#e1251b">JD</text></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m14 6 4 4" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17" cy="18" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.9"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.9"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.9"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M3 7.5 12 12l9-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M2 10 12 4l10 6v10H2z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M7 20v-6h10v6M7 17h10" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9h16l-1.4-5H5.4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M5 9v11h14V9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M10 20v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol>
+  <symbol id="i-frozen" viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7 4 17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-cold" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M9 9h6M12 6v6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-truck2" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="6.5" cy="18.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17" cy="18.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M8 10h3M8 13h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-med" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 7.5v9M7.5 12h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.5 3.5a5 5 0 0 0-6.2 6.3L3 15.1V21h5.9l5.3-5.3a5 5 0 0 0 6.3-6.2l-3 3-3-3 3-3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="m2 13 20-8-6 15-4-5-4 3v-4l-6-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13v-1a8 8 0 0 1 16 0v1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><rect x="2.5" y="13" width="4" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><rect x="17.5" y="13" width="4" height="6" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M19.5 19c0 2-2 3-5 3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M10.5 18h3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20V8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c0-3.2 2.7-5 6-5s6 1.8 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 5.5a3.2 3.2 0 0 1 0 6M17 15c2.4.5 4 2.2 4 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-wechat" viewBox="0 0 24 24"><ellipse cx="9.5" cy="9" rx="7" ry="5.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 18l1.6-2.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="16" cy="15" rx="5.4" ry="4.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19.6 20l1 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-weibo" viewBox="0 0 24 24"><ellipse cx="10" cy="15" rx="6.4" ry="4.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 4c3 0 5 2 5 5M15.5 8c1.4 0 2.4 1 2.4 2.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-douyin" viewBox="0 0 24 24"><path d="M14 3v11.5a4 4 0 1 1-3.4-3.95" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 6.5c1 2 2.6 3.2 5 3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-qq" viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="6.5" ry="7.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9.6" cy="12" r="1.1" fill="currentColor"/><circle cx="14.4" cy="12" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3h3l1.5 4.5-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2L21 14.4v3A2.6 2.6 0 0 1 18.4 20C10.5 19.6 4.4 13.5 4 5.6A2.6 2.6 0 0 1 6.6 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <!-- 物流网络地球：点阵构成 -->
+  <symbol id="i-dots-globe" viewBox="0 0 600 460"></symbol>
+</defs>
+</svg>
+
+<!-- ============ 顶部工具条 ============ -->
+<div class="topbar">
+  <div class="container">
+    <a href="#">集团网站</a>
+    <span class="sep">|</span>
+    <a href="#">繁体中文</a>
+    <span class="sep">|</span>
+    <a href="#">登录</a>
+  </div>
+</div>
+
+<!-- ============ 主导航 ============ -->
+<header class="header">
+  <div class="container">
+    <a class="logo" href="#top" aria-label="京东物流">
+      <svg class="logo-mark" viewBox="0 0 60 30"><use href="#i-logo"/></svg>
+      <span class="logo-text">京东物流</span>
+    </a>
+
+    <ul class="nav">
+      <li><a href="#top">首页</a></li>
+
+      <li>
+        <a href="#services">服务与产品 <span class="caret"></span></a>
+        <div class="megamenu">
+          <div class="megamenu-inner container">
+            <div>
+              <div class="mm-group-title">企业服务</div>
+              <div class="mm-block">
+                <div class="mm-col">
+                  <a href="#services">快递服务</a><a href="#services">快运服务</a><a href="#services">仓配一体</a>
+                  <a href="#services">大件服务</a><a href="#services">送仓服务</a><a href="#services">冷链服务</a>
+                  <a href="#services">医药服务</a><a href="#services">国际服务</a>
+                </div>
+                <div class="mm-col">
+                  <h5>物流科技</h5>
+                  <a href="#services">智能仓储</a><a href="#services">教育产业学院</a>
+                  <a href="#services">智能物流园区</a><a href="#services">数智化供应链</a>
+                  <h5 style="margin-top:14px">物流运力</h5>
+                  <a href="#services">专线包仓</a><a href="#services">全货机包机</a>
+                </div>
+                <div class="mm-col">
+                  <h5>增值服务</h5>
+                  <a href="#services">快递</a><a href="#services">快运</a><a href="#services">仓配一体</a>
+                  <a href="#services">大件</a><a href="#services">送仓</a><a href="#services">冷链</a><a href="#services">医药</a>
+                </div>
+                <div class="mm-col">
+                  <h5>京东服务</h5>
+                  <a href="#services">安装服务</a><a href="#services">维修服务</a>
+                </div>
+              </div>
+            </div>
+            <div class="mm-divider"></div>
+            <div>
+              <div class="mm-group-title">个人服务</div>
+              <div class="mm-block">
+                <div class="mm-col">
+                  <h5>寄快递</h5>
+                  <a href="#services">京东特快</a><a href="#services">京东标快</a><a href="#services">生鲜特快</a>
+                  <a href="#services">生鲜标快</a><a href="#services">送同城</a><a href="#services">寄港澳</a>
+                </div>
+                <div class="mm-col">
+                  <h5>发重货</h5>
+                  <a href="#services">重货标快</a><a href="#services">整车直达</a>
+                  <h5 style="margin-top:14px">寄国际</h5>
+                  <a href="#services">国际快递</a>
+                </div>
+                <div class="mm-col">
+                  <h5>找服务</h5>
+                  <a href="#services">安装服务</a><a href="#services">维修服务</a><a href="#services">清洗服务</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <a href="#industry">解决方案 <span class="caret"></span></a>
+        <div class="megamenu">
+          <div class="megamenu-inner container">
+            <div class="mm-block">
+              <div class="mm-col">
+                <h5>场景方案</h5>
+                <a href="#industry">消费品</a><a href="#industry">3C</a><a href="#industry">大家居</a>
+                <a href="#industry">服饰</a><a href="#industry">家电</a><a href="#industry">汽车</a><a href="#industry">生鲜</a>
+              </div>
+              <div class="mm-col">
+                <h5>行业方案</h5>
+                <a href="#industry">消费品行业</a><a href="#industry">工业品行业</a><a href="#industry">汽车行业</a>
+                <a href="#industry">大时尚行业</a><a href="#industry">家电家居行业</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li><a href="#network">服务支持</a></li>
+
+      <li>
+        <a href="#network">可持续发展 <span class="caret"></span></a>
+        <div class="simple-menu">
+          <a href="#network">ESG</a><a href="#network">青流计划</a><a href="#network">环保资讯</a>
+        </div>
+      </li>
+
+      <li><a href="#app">APP下载</a></li>
+
+      <li>
+        <a href="#footer">关于京东物流 <span class="caret"></span></a>
+        <div class="simple-menu">
+          <a href="#footer">企业介绍</a><a href="#news">新闻中心</a><a href="#footer">视频中心</a><a href="#footer">联系我们</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ 首屏 Banner 轮播 ============ -->
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="京东物流宣传图">
+  <div class="hero-track" id="heroTrack">
+    <a class="hero-slide" href="#services" aria-label="冷链仓配 用京东物流">
+      <img src="img/banner-01.jpg" alt="冷链仓配 用京东物流 —— 精准温控 锁鲜到家" draggable="false">
+    </a>
+    <a class="hero-slide" href="#services" aria-label="今天寄 明天到">
+      <img src="img/banner-02.jpg" alt="今天寄 明天到 —— 跨省急件选京东特快" draggable="false">
+    </a>
+    <a class="hero-slide" href="#services" aria-label="口岸寄行李用京东快递">
+      <img src="img/banner-03.jpg" alt="口岸寄行李用京东快递 —— 轻装出行更省心" draggable="false">
+    </a>
+  </div>
+
+  <button class="hero-arrow prev" type="button" aria-label="上一张"><svg style="transform:rotate(180deg)"><use href="#i-chevron"/></svg></button>
+  <button class="hero-arrow next" type="button" aria-label="下一张"><svg><use href="#i-chevron"/></svg></button>
+  <div class="hero-dots">
+    <button class="active" type="button" aria-label="第1张"></button>
+    <button type="button" aria-label="第2张"></button>
+    <button type="button" aria-label="第3张"></button>
+  </div>
+</section>
+
+<!-- ============ 悬浮搜索条 ============ -->
+<div class="search-panel">
+  <div class="container">
+    <div class="search-main">
+      <svg><use href="#i-search"/></svg>
+      <input type="text" placeholder="请输入运单号或包裹号">
+      <button class="go" type="button">查快递</button>
+    </div>
+    <nav class="search-quick">
+      <a href="#services"><svg><use href="#i-pen"/></svg>我要寄件</a>
+      <a href="#services"><svg><use href="#i-truck"/></svg>运费&amp;时效查询</a>
+      <a href="#services"><svg><use href="#i-grid"/></svg>服务范围</a>
+      <a href="#services"><svg><use href="#i-pin"/></svg>网点查询</a>
+    </nav>
+  </div>
+</div>
+
+<!-- ============ 右侧悬浮工具 ============ -->
+<div class="side-tools">
+  <a class="hot" href="#app"><svg><use href="#i-mobile"/></svg></a>
+  <a href="#footer"><svg><use href="#i-headset"/></svg></a>
+  <a href="#app"><svg><use href="#i-wechat"/></svg></a>
+  <button id="backTop" type="button"><svg><use href="#i-up"/></svg></button>
+</div>
+
+<!-- ============ 面向丰富场景的物流服务 ============ -->
+<section class="sec-services" id="services">
+  <div class="container">
+    <h2 class="sec-title">面向丰富场景的物流服务</h2>
+
+    <!-- 服务导航：一次展示 5 项，箭头切换查看后 5 项 -->
+    <div class="services-nav">
+      <button class="svc-step prev" type="button" id="svcStepPrev" aria-label="查看上一组服务">
+        <svg style="transform:rotate(180deg)"><use href="#i-chevron"/></svg>
+      </button>
+
+      <div class="services-viewport">
+        <div class="services-row" id="servicesRow">
+          <div class="service-item is-active" data-key="express" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-truck"/></svg></span>
+            <span class="si-name">快递快运服务</span>
+          </div>
+          <div class="service-item" data-key="warehouse" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-warehouse"/></svg></span>
+            <span class="si-name">仓配一体服务</span>
+          </div>
+          <div class="service-item" data-key="bulky" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-box"/></svg></span>
+            <span class="si-name">大件服务</span>
+          </div>
+          <div class="service-item" data-key="delivery" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-store"/></svg></span>
+            <span class="si-name">送仓服务</span>
+          </div>
+          <div class="service-item" data-key="cold" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-cold"/></svg></span>
+            <span class="si-name">冷链服务</span>
+          </div>
+          <div class="service-item" data-key="medical" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-med"/></svg></span>
+            <span class="si-name">医药服务</span>
+          </div>
+          <div class="service-item" data-key="jdService" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-tool"/></svg></span>
+            <span class="si-name">京东服务</span>
+          </div>
+          <div class="service-item" data-key="capacity" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-plane"/></svg></span>
+            <span class="si-name">运力服务</span>
+          </div>
+          <div class="service-item" data-key="intl" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-globe"/></svg></span>
+            <span class="si-name">国际物流</span>
+          </div>
+          <div class="service-item" data-key="techItem" tabindex="0">
+            <span class="si-ic"><svg><use href="#i-chip"/></svg></span>
+            <span class="si-name">物流科技</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="svc-step next" type="button" id="svcStepNext" aria-label="查看下一组服务">
+        <svg><use href="#i-chevron"/></svg>
+      </button>
+    </div>
+
+    <!-- 展开区：默认展开第一项，鼠标移入其他项后保持最后停留的项 -->
+    <div class="service-panel is-open" id="servicePanel">
+      <!-- 快递服务 -->
+      <div class="sp-pane is-active" data-pane="express">
+        <div class="sp-copy">
+          <div class="sp-tag">快递快运服务</div>
+          <h3>安全可靠、时效领先的快递服务体验</h3>
+          <p>最快1小时上门揽收，支持预约时间揽收；门到门的递送服务，同时提供便捷、智能的自提服务。时效型、经济型产品组合，给您更多选择。</p>
+          <ul class="sp-list">
+            <li>京东特快 · 时效领先，温暖交付</li>
+            <li>京东标快 · 时效稳定，安全送达</li>
+            <li>生鲜特快 · 极致保鲜，全程温控</li>
+            <li>同城急送 · 快速响应，最快30分钟送达</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-ex-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e3dd"/><stop offset="1" stop-color="#e3bdb2"/></linearGradient>
+  <linearGradient id="sp-ex-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfa79a"/><stop offset="1" stop-color="#a97f72"/></linearGradient>
+  <linearGradient id="sp-ex-box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdfa"/><stop offset="1" stop-color="#e6d8cc"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-ex-sky)"/>
+<rect y="176" width="400" height="64" fill="url(#sp-ex-ground)"/>
+<rect x="50" y="70" width="150" height="118" rx="4" fill="url(#sp-ex-box)" stroke="#c8a99a" stroke-width="2"/>
+<path d="M50 118h150M125 70v118" stroke="#e3d2c6" stroke-width="2"/>
+<path d="M50 118h150" stroke="#b8917f" stroke-width="3"/>
+<rect x="212" y="96" width="96" height="92" rx="4" fill="url(#sp-ex-box)" stroke="#c8a99a" stroke-width="2"/>
+<rect x="224" y="112" width="72" height="26" rx="3" fill="#e1251b"/>
+<g>
+  <circle cx="330" cy="66" r="17" fill="#ffd9b8"/>
+  <path d="M310 122c0-13 9-22 20-22s20 9 20 22v50h-40z" fill="#e1251b"/>
+  <path d="M318 140h24" stroke="#fff" stroke-width="3" stroke-opacity=".45"/>
+  <path d="M350 118l22-14" stroke="#e1251b" stroke-width="8" stroke-linecap="round"/>
+</g>
+<ellipse cx="150" cy="120" rx="80" ry="18" fill="#fff" opacity=".14"/>
+
+          </svg>
+          <figcaption>1 小时上门揽收</figcaption>
+        </figure>
+      </div>
+
+      <!-- 仓配一体服务 -->
+      <div class="sp-pane" data-pane="warehouse">
+        <div class="sp-copy">
+          <div class="sp-tag">仓配一体服务</div>
+          <h3>京仓 + 京配，一盘货高效履约</h3>
+          <p>以京仓/云仓 + 京配/云配服务不同需求的客户，为电商平台商家提供高品质以及性价比的仓配一体物流服务。</p>
+          <ul class="sp-list">
+            <li>稳定的自营资源 · 全国超1500个自营管理仓库</li>
+            <li>灵活的生态资源 · 配送覆盖全国2800+区县</li>
+            <li>专业的物流运营 · 全国统一标准化库内运营</li>
+            <li>丰富的大促经验 · 保障商家10倍+弹性订单</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-wh-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4f0"/><stop offset="1" stop-color="#cfe0d7"/></linearGradient>
+  <linearGradient id="sp-wh-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8cfc4"/><stop offset="1" stop-color="#93b0a3"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-wh-sky)"/>
+<rect y="182" width="400" height="58" fill="url(#sp-wh-ground)"/>
+<path d="M40 108 200 40l160 68v92H40z" fill="#f7fbf9" stroke="#7ba894" stroke-width="2"/>
+<path d="M40 108 200 40l160 68" fill="none" stroke="#7ba894" stroke-width="2"/>
+<rect x="88" y="128" width="70" height="54" rx="3" fill="#e4efe8" stroke="#a3c4b4" stroke-width="2"/>
+<path d="M88 128l35-18 35 18" stroke="#a3c4b4" stroke-width="2" fill="#dcebe2"/>
+<g>
+  <rect x="196" y="132" width="44" height="40" fill="#f5e3c4" stroke="#c9a86e" stroke-width="1.6"/>
+  <rect x="246" y="132" width="44" height="40" fill="#f5e3c4" stroke="#c9a86e" stroke-width="1.6"/>
+  <rect x="296" y="132" width="44" height="40" fill="#f5e3c4" stroke="#c9a86e" stroke-width="1.6"/>
+  <rect x="196" y="88" width="44" height="38" fill="#f7ead4" stroke="#c9a86e" stroke-width="1.6"/>
+  <rect x="246" y="88" width="44" height="38" fill="#f7ead4" stroke="#c9a86e" stroke-width="1.6"/>
+</g>
+<rect x="176" y="62" width="48" height="18" fill="#e1251b"/>
+<rect x="0" y="182" width="400" height="3" fill="#a9c5b7"/>
+
+          </svg>
+          <figcaption>1500+ 自营仓库</figcaption>
+        </figure>
+      </div>
+
+      <!-- 大件服务 -->
+      <div class="sp-pane" data-pane="bulky">
+        <div class="sp-copy">
+          <div class="sp-tag">大件服务</div>
+          <h3>全渠道、逆向全链路一体化</h3>
+          <p>面向家电、家居、电动车、健身器材行业，为客户提供全渠道、逆向全链路一体化的仓 &amp; 配供应链服务。</p>
+          <ul class="sp-list">
+            <li>大件商务仓 · 家电家居专属仓配方案</li>
+            <li>大件合作仓 · 灵活覆盖区域履约</li>
+            <li>送装一体 · 末端安装一次上门搞定</li>
+            <li>逆向回收 · 退换货全链路可追踪</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-bk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf0ea"/><stop offset="1" stop-color="#f0d3c7"/></linearGradient>
+  <linearGradient id="sp-bk-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0bfb0"/><stop offset="1" stop-color="#c39885"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-bk-sky)"/>
+<rect y="186" width="400" height="54" fill="url(#sp-bk-ground)"/>
+<g>
+  <rect x="44" y="82" width="96" height="104" rx="3" fill="#efe4d6" stroke="#c9ab8f" stroke-width="2"/>
+  <rect x="54" y="94" width="76" height="40" fill="#2b3a4a"/>
+  <rect x="60" y="100" width="64" height="28" fill="#5f8fbf" opacity=".85"/>
+  <path d="M92 46v36h14V46z" fill="#b9a68f"/>
+</g>
+<g>
+  <rect x="156" y="104" width="78" height="82" rx="3" fill="#f5ece1" stroke="#c9ab8f" stroke-width="2"/>
+  <rect x="168" y="118" width="54" height="30" rx="2" fill="#d8e6f0"/>
+  <path d="M156 104l39-22 39 22" fill="#f5ece1" stroke="#c9ab8f" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<g>
+  <circle cx="292" cy="104" r="15" fill="#ffd9b8"/>
+  <path d="M272 160c0-12 9-20 20-20s20 8 20 20v44h-40z" fill="#e1251b"/>
+  <path d="M306 136l18-16" stroke="#e1251b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M322 118l14-8" stroke="#8d8d8d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="342" cy="104" r="10" fill="none" stroke="#8d8d8d" stroke-width="4"/>
+</g>
+<ellipse cx="140" cy="120" rx="90" ry="20" fill="#fff" opacity=".13"/>
+
+          </svg>
+          <figcaption>送装一体一次上门</figcaption>
+        </figure>
+      </div>
+
+      <!-- 送仓服务 -->
+      <div class="sp-pane" data-pane="delivery">
+        <div class="sp-copy">
+          <div class="sp-tag">送仓服务</div>
+          <h3>从货源地到收货仓的一体化服务</h3>
+          <p>提供从货源地到收货仓之间的一体化供应链物流服务，聚焦京仓零担市场，支持全货量段入仓需求。</p>
+          <ul class="sp-list">
+            <li>揽收 · 集货 · 转运 · 送仓一票到底</li>
+            <li>主打 5 方及 1 吨以下货物运输</li>
+            <li>仓、退供一体化货物运输服务</li>
+            <li>覆盖广 · 全渠道多平台送仓</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-dl-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#edf2fb"/><stop offset="1" stop-color="#cbd8ef"/></linearGradient>
+  <linearGradient id="sp-dl-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3c2de"/><stop offset="1" stop-color="#8e9fc0"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-dl-sky)"/>
+<rect y="184" width="400" height="56" fill="url(#sp-dl-ground)"/>
+<g>
+  <rect x="36" y="112" width="118" height="72" rx="5" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <path d="M154 128h38l26 24v32h-64z" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <circle cx="74" cy="186" r="14" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <circle cx="124" cy="186" r="14" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <circle cx="190" cy="186" r="14" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <rect x="48" y="86" width="52" height="26" rx="3" fill="#dbe7f8" stroke="#9aabc9" stroke-width="1.6"/>
+  <path d="M36 140h118" stroke="#c8d6ea" stroke-width="2"/>
+</g>
+<g>
+  <path d="M244 150h96" stroke="#e1251b" stroke-width="3" stroke-dasharray="9 7"/>
+  <path d="M340 150l-15-10v20z" fill="#e1251b"/>
+  <rect x="258" y="104" width="66" height="34" rx="4" fill="#fdfefe" stroke="#9aabc9" stroke-width="2"/>
+  <path d="M268 112h46M268 124h32" stroke="#cfdcf0" stroke-width="5"/>
+</g>
+
+          </svg>
+          <figcaption>干线集货转运</figcaption>
+        </figure>
+      </div>
+
+      <!-- 冷链服务 -->
+      <div class="sp-pane" data-pane="cold">
+        <div class="sp-copy">
+          <div class="sp-tag">冷链服务</div>
+          <h3>全程温控，锁鲜到家</h3>
+          <p>覆盖生鲜与医药的温控运输服务，从产地到餐桌、从工厂到医院，全程温度可视，保障安全交付。</p>
+          <ul class="sp-list">
+            <li>仓配211 · 领“鲜”一步</li>
+            <li>智能温控 · 品质如初</li>
+            <li>全网覆盖 · 爆单无忧</li>
+            <li>冷链仓 + 冷链配送一体协同</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-cd-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f5fd"/><stop offset="1" stop-color="#bfdef3"/></linearGradient>
+  <linearGradient id="sp-cd-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d0ea"/><stop offset="1" stop-color="#7fb4d6"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-cd-wall)"/>
+<rect y="182" width="400" height="58" fill="url(#sp-cd-ground)"/>
+<g>
+  <rect x="34" y="72" width="130" height="112" rx="6" fill="#fbfdff" stroke="#79b4d8" stroke-width="2"/>
+  <path d="M34 106h130" stroke="#79b4d8" stroke-width="2"/>
+  <rect x="46" y="116" width="106" height="56" rx="4" fill="#eaf6ff"/>
+  <g stroke="#4aa3d4" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M99 128v34M84 138h30M86 148l26-16M112 148l-26-16"/>
+  </g>
+</g>
+<g>
+  <rect x="186" y="96" width="106" height="88" rx="6" fill="#fbfdff" stroke="#79b4d8" stroke-width="2"/>
+  <rect x="198" y="110" width="82" height="20" rx="4" fill="#dff0fb"/>
+  <rect x="198" y="138" width="60" height="12" rx="6" fill="#eaf6ff"/>
+  <rect x="198" y="158" width="74" height="12" rx="6" fill="#eaf6ff"/>
+</g>
+<g>
+  <rect x="310" y="84" width="58" height="100" rx="6" fill="#fbfdff" stroke="#79b4d8" stroke-width="2"/>
+  <text x="320" y="132" font-family="Arial" font-size="17" font-weight="700" fill="#3f8fbd">-18</text>
+  <text x="330" y="152" font-family="Arial" font-size="12" font-weight="700" fill="#3f8fbd">&#176;C</text>
+</g>
+<rect x="0" y="182" width="400" height="3" fill="#bfdcef"/>
+
+          </svg>
+          <figcaption>冷库精准温控</figcaption>
+        </figure>
+      </div>
+
+      <!-- 医药服务 -->
+      <div class="sp-pane" data-pane="medical">
+        <div class="sp-copy">
+          <div class="sp-tag">医药服务</div>
+          <h3>合规、安全、可追溯的医药配送</h3>
+          <p>为医药企业提供符合GSP规范的仓储与运输服务，全程温度与轨迹可追溯，保障药品安全送达。</p>
+          <ul class="sp-list">
+            <li>GSP 合规仓储 · 温湿度全程监测</li>
+            <li>冷链药品运输 · 2-8°C 精准控温</li>
+            <li>疫苗与生物制品 · 专业温控方案</li>
+            <li>院内配送 · 医院药房直达</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-md-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef8fd"/><stop offset="1" stop-color="#cbe7f5"/></linearGradient>
+  <linearGradient id="sp-md-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3d9ef"/><stop offset="1" stop-color="#8cc0de"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-md-sky)"/>
+<rect y="186" width="400" height="54" fill="url(#sp-md-ground)"/>
+<g>
+  <rect x="40" y="58" width="118" height="128" rx="8" fill="#fdfeff" stroke="#5fa8cf" stroke-width="2"/>
+  <rect x="40" y="58" width="118" height="26" rx="8" fill="#dceffb" stroke="#5fa8cf" stroke-width="2"/>
+  <path d="M99 104v44M77 126h44" stroke="#e1251b" stroke-width="9" stroke-linecap="round"/>
+  <rect x="52" y="150" width="94" height="26" rx="4" fill="#eef8fe"/>
+</g>
+<g>
+  <rect x="182" y="88" width="190" height="98" rx="8" fill="#fdfeff" stroke="#5fa8cf" stroke-width="2"/>
+  <path d="M182 116h190" stroke="#dceffb" stroke-width="2"/>
+  <circle cx="200" cy="102" r="4" fill="#e1251b"/>
+  <rect x="196" y="130" width="76" height="10" rx="5" fill="#dceffb"/>
+  <rect x="196" y="150" width="118" height="10" rx="5" fill="#eef8fe"/>
+  <text x="300" y="176" font-family="Arial" font-size="18" font-weight="700" fill="#3f8fb8">GSP</text>
+</g>
+
+          </svg>
+          <figcaption>GSP 合规医药仓</figcaption>
+        </figure>
+      </div>
+
+      <!-- 京东服务 -->
+      <div class="sp-pane" data-pane="jdService">
+        <div class="sp-copy">
+          <div class="sp-tag">京东服务</div>
+          <h3>安装、维修、清洗，送到家也装到位</h3>
+          <p>提供安装、维修、清洗、保养等高品质到家服务，与物流网络协同，打造真正的“最后一公里”服务闭环。</p>
+          <ul class="sp-list">
+            <li>安装服务 · 家电家居专业安装</li>
+            <li>维修服务 · 上门检测快速响应</li>
+            <li>清洗保养 · 空调洗衣机深度清洗</li>
+            <li>送装一体 · 一次上门完成交付</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-js-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf3f0"/><stop offset="1" stop-color="#f0d6cc"/></linearGradient>
+  <linearGradient id="sp-js-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcbdb1"/><stop offset="1" stop-color="#bd968a"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-js-sky)"/>
+<rect y="186" width="400" height="54" fill="url(#sp-js-ground)"/>
+<g>
+  <rect x="40" y="74" width="106" height="88" rx="5" fill="#fdfcfa" stroke="#d3b3a4" stroke-width="2"/>
+  <rect x="54" y="88" width="78" height="48" rx="3" fill="#26333f"/>
+  <rect x="58" y="92" width="70" height="40" fill="#6fa8c9"/>
+  <rect x="78" y="162" width="30" height="24" fill="#e8dbd2"/>
+</g>
+<g>
+  <circle cx="252" cy="92" r="17" fill="#ffd9b8"/>
+  <path d="M230 150c0-13 10-22 22-22s22 9 22 22v36h-44z" fill="#e1251b"/>
+  <path d="M270 126l30-22" stroke="#e1251b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M298 102l16-10" stroke="#8d8d8d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="324" cy="88" r="12" fill="none" stroke="#8d8d8d" stroke-width="4"/>
+</g>
+<g>
+  <rect x="310" y="150" width="52" height="38" rx="3" fill="#f5ece4" stroke="#d3b3a4" stroke-width="1.6"/>
+  <path d="M310 150l26-14 26 14" fill="#f5ece4" stroke="#d3b3a4" stroke-width="1.6"/>
+</g>
+
+          </svg>
+          <figcaption>送装一体上门服务</figcaption>
+        </figure>
+      </div>
+
+      <!-- 运力服务 -->
+      <div class="sp-pane" data-pane="capacity">
+        <div class="sp-copy">
+          <div class="sp-tag">运力服务</div>
+          <h3>专线包仓、全货机包机，运力一站配齐</h3>
+          <p>整合航空、铁路、公路多种运力资源，为客户提供稳定可控的干线与专线运力解决方案。</p>
+          <ul class="sp-list">
+            <li>专线包仓 · 稳定舱位，按需包板</li>
+            <li>全货机包机 · 整机运力灵活调度</li>
+            <li>多式联运 · 空铁公联运组合</li>
+            <li>运力可视 · 资源状态实时掌握</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-cp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#edf3fe"/><stop offset="1" stop-color="#c7d6f2"/></linearGradient>
+  <linearGradient id="sp-cp-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#adc0e2"/><stop offset="1" stop-color="#8a9ec4"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-cp-sky)"/>
+<rect y="186" width="400" height="54" fill="url(#sp-cp-ground)"/>
+<g>
+  <path d="M44 138 356 96l-112 60-40-12-34 42-14-6 8-44z" fill="#fdfeff" stroke="#8fa6d0" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M150 150l100-24-64 32z" fill="#e6eefb"/>
+  <circle cx="268" cy="112" r="7" fill="#e1251b"/>
+  <rect x="56" y="96" width="62" height="20" rx="3" fill="#fdfeff" stroke="#8fa6d0" stroke-width="1.6"/>
+  <text x="66" y="111" font-family="Arial" font-size="12" font-weight="700" fill="#5f83bd">AIR</text>
+</g>
+<path d="M60 190h300" stroke="#c3d2ec" stroke-width="3"/>
+<g opacity=".5"><path d="M40 210h90M160 210h90M280 210h90" stroke="#c3d2ec" stroke-width="2"/></g>
+
+          </svg>
+          <figcaption>航空专线运力</figcaption>
+        </figure>
+      </div>
+
+      <!-- 国际物流 -->
+      <div class="sp-pane" data-pane="intl">
+        <div class="sp-copy">
+          <div class="sp-tag">国际物流</div>
+          <h3>助力中国品牌一站出海</h3>
+          <p>助力中国制造和中国品牌一站出海，并为全球客户提供优质、高效全面的一体化供应链解决方案。</p>
+          <ul class="sp-list">
+            <li>跨境端到端 · 线上下单，全程保险</li>
+            <li>国际运输 · 一手运力，满足多元需求</li>
+            <li>海外仓配 · 全球近100个保税与海外仓</li>
+            <li>国际快递 · 覆盖全球主要国家</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-in-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4ff"/><stop offset="1" stop-color="#c8d8f6"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-in-sky)"/>
+<g>
+  <circle cx="200" cy="120" r="86" fill="#eaf1ff" stroke="#8fa6dd" stroke-width="2"/>
+  <path d="M114 120h172M200 34c-40 44-40 128 0 172M200 34c40 44 40 128 0 172" fill="none" stroke="#8fa6dd" stroke-width="1.8"/>
+  <path d="M124 84h152M124 156h152" fill="none" stroke="#b4c5ea" stroke-width="1.4"/>
+  <circle cx="150" cy="88" r="5" fill="#e1251b"/>
+  <circle cx="252" cy="150" r="5" fill="#e1251b"/>
+  <circle cx="200" cy="48" r="5" fill="#e1251b"/>
+  <path d="M150 88q56-40 102-30" stroke="#e1251b" stroke-width="2.2" fill="none" stroke-dasharray="7 6"/>
+  <path d="M200 48q-40 54-48 100" stroke="#e1251b" stroke-width="2.2" fill="none" stroke-dasharray="7 6"/>
+</g>
+
+          </svg>
+          <figcaption>全球端到端网络</figcaption>
+        </figure>
+      </div>
+
+      <!-- 物流科技 -->
+      <div class="sp-pane" data-pane="techItem">
+        <div class="sp-copy">
+          <div class="sp-tag">物流科技</div>
+          <h3>自动化、数字化、智能化的技术产品</h3>
+          <p>京东物流科技致力于创新技术服务与多元场景的有机结合，通过自动化、数字化、智能化的物流科技产品与解决方案，推动高效协同的生态赋能。</p>
+          <ul class="sp-list">
+            <li>智能仓储 · 软硬件一体化方案</li>
+            <li>智能物流园区 · 一体化规划运营</li>
+            <li>数智化供应链 · 库存布局持续优化</li>
+            <li>多智能体协同 · 复杂场景自主决策</li>
+          </ul>
+        </div>
+        <figure class="sp-img">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+<defs>
+  <linearGradient id="sp-tc-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f0ff"/><stop offset="1" stop-color="#d9cffb"/></linearGradient>
+  <linearGradient id="sp-tc-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c6b7f2"/><stop offset="1" stop-color="#a893e6"/></linearGradient>
+</defs>
+<rect width="400" height="240" fill="url(#sp-tc-sky)"/>
+<rect y="190" width="400" height="50" fill="url(#sp-tc-ground)"/>
+<g>
+  <rect x="146" y="42" width="196" height="124" rx="8" fill="#fdfdff" stroke="#9d86e8" stroke-width="2"/>
+  <path d="M146 64h196" stroke="#d9cffb" stroke-width="2"/>
+  <circle cx="160" cy="53" r="4" fill="#e1251b"/><circle cx="173" cy="53" r="4" fill="#c6b7f2"/>
+  <path d="M166 132l30-28 26 18 34-36 32 24" stroke="#8b6fe0" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <circle cx="196" cy="104" r="5" fill="#e1251b"/><circle cx="256" cy="86" r="5" fill="#8b6fe0"/>
+  <rect x="160" y="76" width="70" height="8" rx="4" fill="#efe9fe"/>
+</g>
+<g>
+  <rect x="40" y="140" width="86" height="44" rx="4" fill="#fdfdff" stroke="#9d86e8" stroke-width="2"/>
+  <rect x="52" y="152" width="24" height="20" rx="2" fill="#e8e0fd"/>
+  <rect x="84" y="152" width="24" height="20" rx="2" fill="#e8e0fd"/>
+  <circle cx="64" cy="182" r="5" fill="#9d86e8"/><circle cx="104" cy="182" r="5" fill="#9d86e8"/>
+</g>
+<path d="M126 162h18" stroke="#9d86e8" stroke-width="2" stroke-dasharray="5 4"/>
+
+          </svg>
+          <figcaption>智能供应链系统</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ 热门行业解决方案 ============ -->
+<section class="sec-industry" id="industry">
+  <div class="ind-stage">
+    <div class="ind-title">热门行业解决方案</div>
+    <div class="ind-sub">京东物流完善的服务体系为企业保驾护航</div>
+
+    <div class="ind-body">
+      <div class="ind-pane is-active" data-pane="fmcg">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-fmcg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eef4"/><stop offset="1" stop-color="#b7c4d1"/></linearGradient>
+  <linearGradient id="i-fmcg-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8b4bf"/><stop offset="1" stop-color="#7c8894"/></linearGradient>
+  <linearGradient id="i-fmcg-shelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#d5dbe1"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-fmcg-sky)"/>
+<rect y="470" width="1920" height="290" fill="url(#i-fmcg-floor)"/>
+<path d="M0 470h1920v60H0z" fill="#95a2ae" opacity=".6"/>
+<g opacity=".55">
+  <path d="M260 0v470M760 0v470M1260 0v470M1760 0v470" stroke="#ffffff" stroke-width="10"/>
+</g>
+<g>
+  <rect x="60" y="150" width="520" height="320" rx="6" fill="url(#i-fmcg-shelf)"/>
+  <path d="M60 260h520M60 370h520" stroke="#aab4bd" stroke-width="8"/>
+  <g>
+    <rect x="84" y="182" width="52" height="70" fill="#e8b84b"/><rect x="150" y="182" width="52" height="70" fill="#5c9bd6"/>
+    <rect x="216" y="182" width="52" height="70" fill="#d9534f"/><rect x="282" y="182" width="52" height="70" fill="#7fbf7f"/>
+    <rect x="348" y="182" width="52" height="70" fill="#e8b84b"/><rect x="414" y="182" width="52" height="70" fill="#8e7cc3"/>
+    <rect x="480" y="182" width="52" height="70" fill="#5c9bd6"/>
+  </g>
+  <g>
+    <rect x="84" y="292" width="68" height="70" fill="#d9534f"/><rect x="166" y="292" width="68" height="70" fill="#e8b84b"/>
+    <rect x="248" y="292" width="68" height="70" fill="#5c9bd6"/><rect x="330" y="292" width="68" height="70" fill="#7fbf7f"/>
+    <rect x="412" y="292" width="68" height="70" fill="#8e7cc3"/><rect x="494" y="292" width="40" height="70" fill="#e8b84b"/>
+  </g>
+</g>
+<g>
+  <rect x="700" y="120" width="640" height="350" rx="6" fill="url(#i-fmcg-shelf)"/>
+  <path d="M700 238h640M700 356h640" stroke="#aab4bd" stroke-width="8"/>
+  <g>
+    <rect x="724" y="152" width="58" height="78" fill="#5c9bd6"/><rect x="796" y="152" width="58" height="78" fill="#7fbf7f"/>
+    <rect x="868" y="152" width="58" height="78" fill="#e8b84b"/><rect x="940" y="152" width="58" height="78" fill="#d9534f"/>
+    <rect x="1012" y="152" width="58" height="78" fill="#8e7cc3"/><rect x="1084" y="152" width="58" height="78" fill="#5c9bd6"/>
+    <rect x="1156" y="152" width="58" height="78" fill="#7fbf7f"/><rect x="1228" y="152" width="58" height="78" fill="#e8b84b"/>
+  </g>
+  <g>
+    <rect x="724" y="270" width="76" height="78" fill="#e8b84b"/><rect x="814" y="270" width="76" height="78" fill="#d9534f"/>
+    <rect x="904" y="270" width="76" height="78" fill="#5c9bd6"/><rect x="994" y="270" width="76" height="78" fill="#7fbf7f"/>
+    <rect x="1084" y="270" width="76" height="78" fill="#8e7cc3"/><rect x="1174" y="270" width="76" height="78" fill="#e8b84b"/>
+  </g>
+</g>
+<g fill="#ffffff" opacity=".9">
+  <rect x="1400" y="330" width="150" height="140" rx="6"/>
+  <rect x="1570" y="330" width="150" height="140" rx="6"/>
+  <rect x="1480" y="190" width="150" height="140" rx="6"/>
+</g>
+<g fill="#c9d2da">
+  <rect x="1416" y="346" width="118" height="14" rx="7"/><rect x="1416" y="372" width="86" height="12" rx="6"/>
+  <rect x="1586" y="346" width="118" height="14" rx="7"/><rect x="1586" y="372" width="86" height="12" rx="6"/>
+  <rect x="1496" y="206" width="118" height="14" rx="7"/><rect x="1496" y="232" width="86" height="12" rx="6"/>
+</g>
+<rect x="1400" y="300" width="150" height="30" fill="#c4160a"/>
+<rect x="1570" y="300" width="150" height="30" fill="#c4160a"/>
+<rect x="1480" y="160" width="150" height="30" fill="#c4160a"/>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">快消</strong>
+            <p>京东物流为快消品牌提供全渠道库存共享与快速履约，支撑高频补货与促销爆发，让好货不断档。</p>
+            <div class="ind-list">
+              <span>多渠道库存一盘货</span>
+              <span>区域仓快速分拨</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ind-pane" data-pane="apparel">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-ap-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e9e4"/><stop offset="1" stop-color="#c9b2a8"/></linearGradient>
+  <linearGradient id="i-ap-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b99e92"/><stop offset="1" stop-color="#8a6f65"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-ap-sky)"/>
+<rect y="500" width="1920" height="260" fill="url(#i-ap-floor)"/>
+<g opacity=".35" fill="#ffffff">
+  <rect x="120" y="80" width="300" height="420"/>
+  <rect x="1500" y="80" width="300" height="420"/>
+</g>
+<g stroke="#9c8074" stroke-width="6" fill="none">
+  <path d="M420 130h1080"/>
+  <path d="M520 130v30M720 130v30M920 130v30M1120 130v30M1320 130v30"/>
+</g>
+<g>
+  <path d="M520 160h90l-20 120h-50z" fill="#3f6e8c"/>
+  <path d="M720 160h90l-20 150h-50z" fill="#a8412f"/>
+  <path d="M920 160h90l-20 130h-50z" fill="#e8dcc8"/>
+  <path d="M1120 160h90l-20 140h-50z" fill="#5c7a5a"/>
+  <path d="M1320 160h90l-20 110h-50z" fill="#8e7cc3"/>
+</g>
+<g>
+  <rect x="1640" y="330" width="150" height="40" rx="8" fill="#fff"/>
+  <rect x="1656" y="372" width="12" height="140" fill="#d5dbe1"/>
+  <rect x="1756" y="372" width="12" height="140" fill="#d5dbe1"/>
+</g>
+<g fill="#e1251b">
+  <rect x="1648" y="340" width="120" height="8" rx="4"/>
+  <rect x="1648" y="354" width="80" height="6" rx="3" fill-opacity=".5"/>
+</g>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">服饰</strong>
+            <p>京东物流秉承客户为先，利用物流覆盖全国的仓配网络，为客户提供优质的基础物流服务。</p>
+            <div class="ind-list">
+              <span>电商平台物流评分提升</span>
+              <span>正逆一体</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ind-pane" data-pane="appliance">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-ae-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f7"/><stop offset="1" stop-color="#c3d0da"/></linearGradient>
+  <linearGradient id="i-ae-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b2bec8"/><stop offset="1" stop-color="#8897a3"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-ae-sky)"/>
+<rect y="490" width="1920" height="270" fill="url(#i-ae-floor)"/>
+<g>
+  <rect x="200" y="180" width="300" height="310" rx="12" fill="#ffffff" stroke="#9fb0be" stroke-width="4"/>
+  <path d="M210 300h280M210 392h280" stroke="#d6dee4" stroke-width="4"/>
+  <rect x="246" y="252" width="60" height="14" rx="7" fill="#c4160a"/>
+  <rect x="246" y="330" width="80" height="10" rx="5" fill="#dbe3e8"/>
+</g>
+<g>
+  <rect x="620" y="300" width="300" height="190" rx="12" fill="#ffffff" stroke="#9fb0be" stroke-width="4"/>
+  <circle cx="770" cy="395" r="62" fill="#eef4f8" stroke="#9fb0be" stroke-width="4"/>
+  <circle cx="770" cy="395" r="40" fill="#cfe0ea"/>
+  <circle cx="640" cy="330" r="8" fill="#c4160a"/><circle cx="662" cy="330" r="8" fill="#9fb0be"/>
+</g>
+<g>
+  <rect x="1050" y="230" width="260" height="260" rx="12" fill="#ffffff" stroke="#9fb0be" stroke-width="4"/>
+  <rect x="1074" y="254" width="212" height="150" rx="6" fill="#e6f0f7"/>
+  <path d="M1090 380l50-46 40 28 50-58 44 36" stroke="#6d92b5" stroke-width="6" fill="none"/>
+  <rect x="1160" y="420" width="40" height="10" rx="5" fill="#c4160a"/>
+</g>
+<g>
+  <rect x="1380" y="330" width="360" height="160" rx="12" fill="#ffffff" stroke="#9fb0be" stroke-width="4"/>
+  <circle cx="1440" cy="410" r="16" fill="#ffd9b0"/>
+  <path d="M1410 490v-56c0-18 13-30 30-30s30 12 30 30v56z" fill="#e1251b"/>
+  <path d="M1470 420l80-40" stroke="#e1251b" stroke-width="10" stroke-linecap="round"/>
+  <rect x="1550" y="360" width="34" height="34" rx="4" fill="#9fb0be"/>
+</g>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">家电</strong>
+            <p>大件送装一体，覆盖全渠道正逆向链路，为家电品牌提供仓配一体化服务，送装一次上门。</p>
+            <div class="ind-list">
+              <span>送装一体</span>
+              <span>逆向回收</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ind-pane" data-pane="digital">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-dg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e2838"/><stop offset="1" stop-color="#3b4a63"/></linearGradient>
+  <linearGradient id="i-dg-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3547"/><stop offset="1" stop-color="#151c27"/></linearGradient>
+  <linearGradient id="i-dg-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7fb3"/><stop offset="1" stop-color="#1b2a3d"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-dg-sky)"/>
+<rect y="500" width="1920" height="260" fill="url(#i-dg-floor)"/>
+<g opacity=".16" stroke="#8fb4e8" stroke-width="2">
+  <path d="M0 200h1920M0 340h1920M0 480h1920"/>
+  <path d="M300 0v760M700 0v760M1100 0v760M1500 0v760"/>
+</g>
+<g>
+  <rect x="240" y="200" width="420" height="260" rx="14" fill="url(#i-dg-screen)" stroke="#7fa8d6" stroke-width="4"/>
+  <path d="M280 400l80-70 60 40 80-96 70 54" stroke="#a9c9ec" stroke-width="6" fill="none"/>
+  <circle cx="380" cy="340" r="10" fill="#e1251b"/>
+  <rect x="380" y="460" width="140" height="20" rx="6" fill="#4a5b73"/>
+</g>
+<g>
+  <rect x="760" y="260" width="200" height="340" rx="24" fill="#10161f" stroke="#7fa8d6" stroke-width="4"/>
+  <rect x="780" y="290" width="160" height="280" rx="14" fill="url(#i-dg-screen)"/>
+</g>
+<g>
+  <rect x="1030" y="330" width="340" height="230" rx="16" fill="#10161f" stroke="#7fa8d6" stroke-width="4"/>
+  <rect x="1048" y="348" width="304" height="194" rx="8" fill="url(#i-dg-screen)"/>
+  <path d="M1090 480l70-60 56 40 70-84" stroke="#a9c9ec" stroke-width="5" fill="none"/>
+</g>
+<g>
+  <rect x="1440" y="380" width="180" height="180" rx="10" fill="#f3f6fa" stroke="#7fa8d6" stroke-width="4"/>
+  <rect x="1470" y="410" width="120" height="80" rx="6" fill="#cfe0ea"/>
+  <path d="M1486 470l30-26 24 18 30-34" stroke="#5f87b3" stroke-width="4" fill="none"/>
+</g>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">3C</strong>
+            <p>高值商品全程可控，精密包装与安全交付，为数码品牌提供从仓到门的高品质物流服务。</p>
+            <div class="ind-list">
+              <span>高值保障</span>
+              <span>精密包装</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ind-pane" data-pane="auto">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-at-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe5ea"/><stop offset="1" stop-color="#aab6c0"/></linearGradient>
+  <linearGradient id="i-at-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#919ca6"/><stop offset="1" stop-color="#6b747d"/></linearGradient>
+  <linearGradient id="i-at-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfdfe"/><stop offset="1" stop-color="#c9d2d9"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-at-sky)"/>
+<rect y="470" width="1920" height="290" fill="url(#i-at-floor)"/>
+<g opacity=".3" fill="#ffffff">
+  <rect x="140" y="120" width="120" height="350"/>
+  <rect x="1660" y="120" width="120" height="350"/>
+</g>
+<g>
+  <rect x="300" y="380" width="1240" height="110" rx="24" fill="url(#i-at-body)" stroke="#8a949c" stroke-width="4"/>
+  <path d="M520 380l110-90h480l140 90z" fill="url(#i-at-body)" stroke="#8a949c" stroke-width="4"/>
+  <path d="M600 300h420l90 80H540z" fill="#d6e3ec" stroke="#8a949c" stroke-width="3"/>
+  <circle cx="520" cy="500" r="62" fill="#2a2f35"/><circle cx="520" cy="500" r="24" fill="#98a2ab"/>
+  <circle cx="1300" cy="500" r="62" fill="#2a2f35"/><circle cx="1300" cy="500" r="24" fill="#98a2ab"/>
+  <rect x="1450" y="400" width="120" height="70" rx="6" fill="#fff" stroke="#8a949c" stroke-width="4"/>
+  <path d="M1470 420h80M1470 440h56" stroke="#c9d2d9" stroke-width="6"/>
+</g>
+<g stroke="#c4160a" stroke-width="6" fill="none" stroke-dasharray="18 14">
+  <path d="M180 200h1560"/>
+</g>
+<path d="M1740 200l-26-16v32z" fill="#c4160a"/>
+<circle cx="260" cy="160" r="18" fill="#c4160a"/>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">汽车</strong>
+            <p>零部件入厂物流与整车发运，在途可视化保障生产连续性，为汽车产业提供一体化供应链服务。</p>
+            <div class="ind-list">
+              <span>入厂物流</span>
+              <span>在途可视</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ind-pane" data-pane="fresh">
+        <svg class="ind-pane-bg" viewBox="0 0 1920 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+
+<defs>
+  <linearGradient id="i-fs-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf5ee"/><stop offset="1" stop-color="#b9d6c4"/></linearGradient>
+  <linearGradient id="i-fs-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c9b4"/><stop offset="1" stop-color="#7ba88a"/></linearGradient>
+</defs>
+<rect width="1920" height="760" fill="url(#i-fs-sky)"/>
+<rect y="500" width="1920" height="260" fill="url(#i-fs-floor)"/>
+<g>
+  <rect x="150" y="150" width="520" height="320" rx="8" fill="#ffffff" stroke="#8aa39a" stroke-width="4"/>
+  <path d="M150 260h520M150 372h520" stroke="#c7d9cf" stroke-width="6"/>
+  <g>
+    <circle cx="230" cy="226" r="32" fill="#ff6b52"/><circle cx="330" cy="226" r="32" fill="#ffc233"/>
+    <circle cx="430" cy="226" r="32" fill="#7fbf7f"/><circle cx="540" cy="226" r="32" fill="#ff6b52"/>
+    <circle cx="250" cy="338" r="30" fill="#ffc233"/><circle cx="380" cy="338" r="30" fill="#ff6b52"/>
+    <circle cx="510" cy="338" r="30" fill="#7fbf7f"/>
+  </g>
+  <text x="180" y="452" font-family="Arial" font-size="30" font-weight="700" fill="#3f7a5b">2°C ~ 8°C</text>
+</g>
+<g>
+  <rect x="760" y="250" width="440" height="220" rx="14" fill="#ffffff" stroke="#8aa39a" stroke-width="4"/>
+  <rect x="790" y="280" width="180" height="160" rx="8" fill="#e6f4ea"/>
+  <circle cx="880" cy="360" r="46" fill="#5f9e74"/>
+  <rect x="1000" y="290" width="170" height="18" rx="9" fill="#c7d9cf"/>
+  <rect x="1000" y="324" width="130" height="16" rx="8" fill="#dfeee5"/>
+  <rect x="1000" y="356" width="150" height="16" rx="8" fill="#dfeee5"/>
+  <rect x="1000" y="396" width="90" height="34" rx="17" fill="#e1251b"/>
+</g>
+<g>
+  <rect x="1300" y="300" width="420" height="190" rx="14" fill="#ffffff" stroke="#8aa39a" stroke-width="4"/>
+  <path d="M1300 360h420" stroke="#c7d9cf" stroke-width="4"/>
+  <text x="1330" y="344" font-family="Arial" font-size="26" font-weight="700" fill="#3f7a5b">-18°C</text>
+  <circle cx="1360" cy="430" r="26" fill="#8fc7a4"/><circle cx="1430" cy="430" r="26" fill="#ffc233"/>
+  <circle cx="1500" cy="430" r="26" fill="#ff6b52"/><circle cx="1570" cy="430" r="26" fill="#7fbf7f"/>
+  <circle cx="1640" cy="430" r="26" fill="#8fc7a4"/>
+</g>
+        </svg>
+        <div class="ind-shade"></div>
+        <div class="container">
+          <div class="ind-copy">
+            <strong class="ind-name">生鲜</strong>
+            <p>全国冷链网络覆盖，温控全程可视，保障从产地到餐桌的新鲜，让每一份鲜味准时送达。</p>
+            <div class="ind-list">
+              <span>全程冷链</span>
+              <span>温控可视</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 栏目：浮在图片背景的中下方 -->
+  <div class="ind-tabs-wrap">
+    <div class="ind-tabs" id="industryTabs">
+      <div class="ind-tab is-active" data-key="fmcg" tabindex="0"><span>快消</span></div>
+      <div class="ind-tab" data-key="apparel" tabindex="0"><span>服饰</span></div>
+      <div class="ind-tab" data-key="appliance" tabindex="0"><span>家电</span></div>
+      <div class="ind-tab" data-key="digital" tabindex="0"><span>3C</span></div>
+      <div class="ind-tab" data-key="auto" tabindex="0"><span>汽车</span></div>
+      <div class="ind-tab" data-key="fresh" tabindex="0"><span>生鲜</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 物流网络 ============ -->
+<section class="sec-network" id="network">
+  <!-- 点阵地球 -->
+  <svg class="net-globe" viewBox="0 0 620 460" aria-hidden="true">
+    <defs>
+      <radialGradient id="globeFade" cx="50%" cy="50%" r="50%">
+        <stop offset="55%" stop-color="#e1251b" stop-opacity=".85"/>
+        <stop offset="100%" stop-color="#e1251b" stop-opacity=".05"/>
+      </radialGradient>
+      <mask id="globeMask">
+        <circle cx="310" cy="230" r="205" fill="#fff"/>
+      </mask>
+    </defs>
+    <g mask="url(#globeMask)" fill="#e1251b">
+      <g id="dotGrid"></g>
+    </g>
+    <circle cx="310" cy="230" r="205" fill="none" stroke="#e1251b" stroke-opacity=".18" stroke-width="1"/>
+    <circle cx="310" cy="230" r="160" fill="none" stroke="#e1251b" stroke-opacity=".12" stroke-width="1"/>
+    <circle cx="310" cy="230" r="110" fill="none" stroke="#e1251b" stroke-opacity=".10" stroke-width="1"/>
+  </svg>
+
+  <div class="container">
+    <h2 class="sec-title">物流网络</h2>
+    <p class="sec-sub">遍布全球的基础设施为物流提供快速稳定、智能可靠的服务</p>
+
+    <div class="net-body">
+      <div class="net-stats">
+        <div class="net-stat">
+          <div class="num">6<small>大网络</small></div>
+          <h5>仓储网络、综合运输网络、最后一公里配送网络、大件网络、冷链物流网络和跨境物流网络</h5>
+        </div>
+        <div class="net-stat">
+          <div class="num">3,600<small>个</small></div>
+          <p>京东物流已拥有超3600个仓库</p>
+        </div>
+        <div class="net-stat">
+          <div class="num">3,400<small>万平方米</small></div>
+          <p>仓库总管理面积超3400万平方米</p>
+        </div>
+        <div class="net-stat">
+          <div class="num">25<small>个</small></div>
+          <p>京东物流海外仓已覆盖全球25个国家和地区</p>
+        </div>
+      </div>
+
+      <div class="net-circles">
+        <div class="net-circle"><svg><use href="#i-globe"/></svg><span>全球覆盖</span></div>
+        <div class="net-circle"><svg><use href="#i-data"/></svg><span>数智融合</span></div>
+        <div class="net-circle"><svg><use href="#i-team"/></svg><span>全链共生</span></div>
+        <div class="net-circle"><svg><use href="#i-clock"/></svg><span>7*24h响应</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 新闻动态 ============ -->
+<section class="sec-news" id="news">
+  <div class="container">
+    <h2 class="sec-title">新闻动态</h2>
+    <div class="news-grid">
+      <a class="news-card" href="#news">
+        <div class="nc-cover" style="background:linear-gradient(150deg,#f3d9d6,#e9c3bd)">
+          <span class="tag">新闻</span>
+          <div class="paper">
+            <span class="paper-title">京东物流（2026年）第三季度业绩报告</span>
+            <span class="paper-line"></span><span class="paper-line mid"></span><span class="paper-line short"></span>
+            <span class="paper-date">2026.11.17</span>
+          </div>
+        </div>
+        <div class="nc-body">一图看懂：京东物流第三季度经营利润同比增幅39.2%，持续…</div>
+      </a>
+      <a class="news-card" href="#news">
+        <div class="nc-cover" style="background:linear-gradient(150deg,#d9e6f2,#c3d6e6)">
+          <span class="tag">新闻</span>
+          <div class="paper">
+            <span class="paper-title">京东物流2025年ESG报告</span>
+            <span class="paper-line"></span><span class="paper-line mid"></span><span class="paper-line short"></span>
+            <span class="paper-date">2026.04.23</span>
+          </div>
+        </div>
+        <div class="nc-body">一图读懂京东物流2025年ESG报告</div>
+      </a>
+      <a class="news-card" href="#news">
+        <div class="nc-cover" style="background:linear-gradient(150deg,#e5e5e5,#d2d2d2)">
+          <span class="tag">新闻</span>
+          <div class="paper">
+            <span class="paper-title">全球最高标准 京东物流斩获国际软件研发界“奥斯卡”</span>
+            <span class="paper-line"></span><span class="paper-line mid"></span><span class="paper-line short"></span>
+            <span class="paper-date">2026.05.14</span>
+          </div>
+        </div>
+        <div class="nc-body">全球最高标准 京东物流斩获国际软件研发界“奥斯卡”</div>
+      </a>
+      <a class="news-card" href="#news">
+        <div class="nc-cover" style="background:linear-gradient(150deg,#f0e6d2,#e3d3b3)">
+          <span class="tag">新闻</span>
+          <div class="paper">
+            <span class="paper-title">服务授权破 3 亿！京东物流发布 JDL Express</span>
+            <span class="paper-line"></span><span class="paper-line mid"></span><span class="paper-line short"></span>
+            <span class="paper-date">2026.08.14</span>
+          </div>
+        </div>
+        <div class="nc-body">服务授权破3亿！京东物流发布JDL Express Investment…</div>
+      </a>
+      <div class="news-more">
+        <a href="#news">更多新闻 <svg><use href="#i-chevron"/></svg></a>
+        <a href="#news">更多活动 <svg><use href="#i-chevron"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 下载京东快递 APP ============ -->
+<section class="sec-app" id="app">
+  <div class="container">
+    <div class="app-body">
+      <div class="app-left">
+        <div class="app-qr">
+          <div class="qr-box">
+            <svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true">
+              <rect width="100" height="100" fill="#fff"/>
+              <g fill="#1a1a1a">
+                <rect x="4" y="4" width="22" height="22"/><rect x="74" y="4" width="22" height="22"/><rect x="4" y="74" width="22" height="22"/>
+                <rect x="10" y="10" width="10" height="10" fill="#fff"/><rect x="80" y="10" width="10" height="10" fill="#fff"/><rect x="10" y="80" width="10" height="10" fill="#fff"/>
+                <rect x="34" y="6" width="6" height="6"/><rect x="46" y="6" width="6" height="6"/><rect x="34" y="18" width="6" height="6"/><rect x="58" y="18" width="6" height="6"/>
+                <rect x="6" y="34" width="6" height="6"/><rect x="18" y="34" width="6" height="6"/><rect x="34" y="34" width="10" height="10"/><rect x="50" y="34" width="6" height="6"/>
+                <rect x="62" y="34" width="6" height="6"/><rect x="74" y="34" width="6" height="6"/><rect x="86" y="34" width="6" height="6"/>
+                <rect x="6" y="50" width="6" height="6"/><rect x="34" y="50" width="6" height="6"/><rect x="46" y="50" width="10" height="10"/><rect x="62" y="50" width="6" height="6"/><rect x="86" y="50" width="6" height="6"/>
+                <rect x="18" y="62" width="6" height="6"/><rect x="34" y="62" width="6" height="6"/><rect x="50" y="62" width="6" height="6"/><rect x="74" y="62" width="6" height="6"/>
+                <rect x="40" y="74" width="6" height="6"/><rect x="52" y="74" width="6" height="6"/><rect x="64" y="74" width="10" height="10"/><rect x="80" y="74" width="6" height="6"/>
+                <rect x="40" y="86" width="10" height="10"/><rect x="58" y="86" width="6" height="6"/><rect x="74" y="86" width="6" height="6"/><rect x="86" y="86" width="8" height="8"/>
+              </g>
+              <rect x="34" y="34" width="10" height="10" fill="#e1251b"/>
+            </svg>
+          </div>
+          <span>扫码下载</span>
+        </div>
+        <div class="app-info">
+          <div class="app-title">
+            <span class="app-ic"><svg width="18" height="18"><use href="#i-mobile"/></svg></span>
+            <b>下载京东快递APP</b>
+          </div>
+          <p class="app-sub">寄快递找服务，一个APP全搞定</p>
+          <p class="app-benefit"><b>新人专享888元寄件权益</b></p>
+        </div>
+      </div>
+
+      <div class="app-sells">
+        <a class="app-sell" href="#app">
+          <span class="as-ic"><svg><use href="#i-box"/></svg></span>
+          <div><b>从寄件寄出 到上门服务</b><span>一站式搞定所有需求</span></div>
+        </a>
+        <a class="app-sell" href="#app">
+          <span class="as-ic"><svg><use href="#i-pin"/></svg></span>
+          <div><b>万物皆可寄 简单又省心</b><span>快递 / 大件 / 寄柜 等 7 大品类</span></div>
+        </a>
+        <a class="app-sell" href="#app">
+          <span class="as-ic"><svg><use href="#i-truck"/></svg></span>
+          <div><b>上门服务一站搞定 不让快递</b><span>寄 / 收 / 取 / 寄 上门全搞定</span></div>
+        </a>
+        <a class="app-sell" href="#app">
+          <span class="as-ic"><svg><use href="#i-pen"/></svg></span>
+          <div><b>物流交由AI小助手 更省心</b><span>AI智能客服、智能预约、智能提醒</span></div>
+        </a>
+      </div>
+
+      <div class="app-phones">
+        <div class="phone"><div class="phone-inner">
+          <span class="ph-bar"></span>
+          <div class="ph-card red"></div>
+          <div class="ph-row"><i></i><i></i><i></i></div>
+          <div class="ph-card"></div>
+          <div class="ph-card"></div>
+          <span class="ph-btn"></span>
+        </div></div>
+        <div class="phone"><div class="phone-inner">
+          <span class="ph-bar"></span>
+          <div class="ph-row"><i></i><i></i></div>
+          <div class="ph-card" style="height:64px"></div>
+          <div class="ph-row"><i></i><i></i></div>
+          <span class="ph-btn"></span>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="app-foot">
+      <span class="af-item">更多联系方式：</span>
+      <span class="af-item"><svg><use href="#i-wechat"/></svg>微信公众号</span>
+      <span class="af-item"><svg><use href="#i-grid"/></svg>小程序</span>
+      <span class="af-item"><svg><use href="#i-store"/></svg>企业微信</span>
+      <span class="af-item">咨询电话：<b>950616</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 页脚 ============ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h5>更多推荐</h5>
+        <a href="#services">京东服务</a>
+        <a href="#news">最新资讯</a>
+        <a href="#services">航空业务合</a>
+        <a href="#services">商家优质渠道</a>
+      </div>
+      <div class="footer-col">
+        <h5>便捷入口</h5>
+        <a href="#services">商家工作台</a>
+        <a href="#services">电子合同签约</a>
+        <a href="#footer">意见反馈</a>
+      </div>
+      <div class="footer-col">
+        <h5>服务支持</h5>
+        <a href="#services">寄快递</a>
+        <a href="#services">查快递</a>
+        <a href="#services">服务范围查询</a>
+        <a href="#services">服务规则</a>
+        <a href="#services">物流合作</a>
+      </div>
+      <div class="footer-col">
+        <h5>可持续发展</h5>
+        <a href="#network">ESG</a>
+        <a href="#network">碳中和计划</a>
+      </div>
+      <div class="footer-col">
+        <h5>关于我们</h5>
+        <a href="#footer">公司简介</a>
+        <a href="#news">新闻公告</a>
+        <a href="#footer">投资者关系</a>
+        <a href="#footer">联系我们</a>
+        <a href="#footer">政企合作</a>
+      </div>
+      <div class="footer-col">
+        <h5>友情链接</h5>
+        <a href="#footer">京东集团</a>
+        <a href="#footer">京东企业购</a>
+      </div>
+    </div>
+
+    <div class="footer-social">
+      <a href="#footer" aria-label="微信"><svg><use href="#i-wechat"/></svg></a>
+      <a href="#footer" aria-label="微博"><svg><use href="#i-weibo"/></svg></a>
+      <a href="#footer" aria-label="抖音"><svg><use href="#i-douyin"/></svg></a>
+      <a href="#footer" aria-label="QQ"><svg><use href="#i-qq"/></svg></a>
+      <a href="#footer" aria-label="邮箱"><svg><use href="#i-mail"/></svg></a>
+      <a href="#footer" aria-label="电话"><svg><use href="#i-phone"/></svg></a>
+    </div>
+
+    <div class="footer-bottom">
+      2004-2025©京东物流版权所有 <a href="#footer">投资者关系 Investor Relations</a><span class="sep">|</span>
+      <a href="#footer">服务规则</a><span class="sep">|</span>
+      <a href="#footer">个人信息保护政策</a><span class="sep">|</span>
+      <a href="#footer">营业执照</a><span class="sep">|</span>
+      京公网安备11011502005548号<span class="sep">|</span>增值电信业务经营许可证：京ICP备12005109号-7
+      <br>
+      本页面为 www.jdl.com 首页的静态视觉复刻，仅用于学习交流，非官方网站，不提供任何真实业务功能。
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

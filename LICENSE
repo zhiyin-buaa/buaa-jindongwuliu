@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2025 jdl-buaaaaaa-clone contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+注意 / Notice:
+
+本许可证仅适用于本仓库中的代码（HTML / CSS / JavaScript 结构）。
+
+页面中涉及的「京东物流」商标、品牌标识、Logo，以及 img/ 目录下的宣传
+图片，其著作权与商标权均归京东物流（JD Logistics）所有，不在本 MIT 许可证
+的授权范围内，不得用于任何商业用途。本项目仅为前端学习与交流用途的静态
+页面复刻，与京东物流官方无任何关联。
+
+The MIT license above covers the source code in this repository only. All
+trademarks, brand names, logos and promotional images (including those under
+the img/ directory) remain the property of JD Logistics and are NOT covered by
+this license. This project is a non-official static page replica for learning
+purposes only.
